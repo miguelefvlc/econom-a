@@ -143,36 +143,36 @@ Fecha,Concepto,Cantidad,Tipo
 "2026-09-11,""Viajes"",104,Gasto"
 "2026-09-11,""Compras - Otro"",200,Gasto"
 "2026-09-11,""Impuestos y Renta"",73,Gasto"
-2026-10-09,"Nómina",1081,Ingreso
-2026-10-24,"Ocio - Restaurantes",20,Gasto
-2026-10-31,"Ocio - Comida a domicilio",14,Gasto
-2026-10-31,"Transporte - Combustible",10,Gasto
-2026-10-31,"Regalo",10,Gasto
-2026-10-31,"Compras - Otro",49,Gasto
-2026-11-01,"Hogar - Hipoteca",209,Gasto
-2026-11-01,"Hogar - Seguro de vida",18,Gasto
-2026-11-01,"Hogar - Seguro de hogar",27,Gasto
-2026-11-01,"Hogar - Otro",200,Gasto
-2026-11-01,"Deporte - Gym",15,Gasto
-2026-11-01,"Deporte - Fisioterapeuta",45,Gasto
-2026-11-01,"Plataformas",20,Gasto
-2026-11-04,"Hogar - Comedor",17,Gasto
-2026-11-04,"Compras - Otro",3,Gasto
-2026-11-04,"Transporte - Otro",30,Gasto
-2026-11-05,"Impuestos y Renta",69,Gasto
-2026-11-11,"Transporte - Combustible",10,Gasto
-2026-11-12,"Nómina",540,Ingreso
-2026-11-12,"Ocio - Restaurantes",14,Gasto
-2026-12-01,"Hogar - Hipoteca",209,Gasto
-2026-12-01,"Hogar - Seguro de vida",18,Gasto
-2026-12-01,"Hogar - Seguro de hogar",27,Gasto
-2026-12-01,"Hogar - Otro",200,Gasto
-2026-12-01,"Deporte - Gym",15,Gasto
-2026-12-01,"Deporte - Fisioterapeuta",45,Gasto
-2026-12-01,"Plataformas",20,Gasto
-2026-12-01,"Compras - Otro",140,Gasto
-2026-12-01,"Ocio - Restaurantes",37,Gasto
-2026-12-01,"Transporte - Combustible",17,Gasto
-2026-12-01,"Impuestos y Renta",70,Gasto
-2026-12-01,"Hogar - Comedor",17,Gasto
-2026-12-01,"Transporte - Otro",30,Gasto
+"2026-10-09,""Nómina"",1081,Ingreso"
+"2026-10-24,""Ocio - Restaurantes"",20,Gasto"
+"2026-10-31,""Ocio - Comida a domicilio"",14,Gasto"
+"2026-10-31,""Transporte - Combustible"",10,Gasto"
+"2026-10-31,""Regalo"",10,Gasto"
+"2026-10-31,""Compras - Otro"",49,Gasto"
+"2026-11-01,""Hogar - Hipoteca"",209,Gasto"
+"2026-11-01,""Hogar - Seguro de vida"",18,Gasto"
+"2026-11-01,""Hogar - Seguro de hogar"",27,Gasto"
+"2026-11-01,""Hogar - Otro"",200,Gasto"
+"2026-11-01,""Deporte - Gym"",15,Gasto"
+"2026-11-01,""Deporte - Fisioterapeuta"",45,Gasto"
+"2026-11-01,""Plataformas"",20,Gasto"
+"2026-11-04,""Hogar - Comedor"",17,Gasto"
+"2026-11-04,""Compras - Otro"",3,Gasto"
+"2026-11-04,""Transporte - Otro"",30,Gasto"
+"2026-11-05,""Impuestos y Renta"",69,Gasto"
+"2026-11-11,""Transporte - Combustible"",10,Gasto"
+"2026-11-12,""Nómina"",540,Ingreso"
+"2026-11-12,""Ocio - Restaurantes"",14,Gasto"
+"2026-12-01,""Hogar - Hipoteca"",209,Gasto"
+"2026-12-01,""Hogar - Seguro de vida"",18,Gasto"
+"2026-12-01,""Hogar - Seguro de hogar"",27,Gasto"
+"2026-12-01,""Hogar - Otro"",200,Gasto"
+"2026-11-01,""Deporte - Gym"",15,Gasto"
+"2026-11-01,""Deporte - Fisioterapeuta"",45,Gasto"
+"2026-11-01,""Plataformas"",20,Gasto"
+"2026-11-01,""Compras - Otro"",140,Gasto"
+"2026-11-01,""Ocio - Restaurantes"",37,Gasto"
+"2026-11-01,""Transporte - Combustible"",17,Gasto"
+"2026-11-01,""Impuestos y Renta"",70,Gasto"
+"2026-11-01,""Hogar - Comedor"",17,Gasto"
+"2026-12-01,""Transporte - Otro"",30,Gasto"
