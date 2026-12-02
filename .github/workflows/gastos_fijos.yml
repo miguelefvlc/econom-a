@@ -36,8 +36,9 @@ jobs:
           echo "$DATE_STR,\"Hogar - Seguro de hogar\",27,Gasto" >> "$FILE"
           echo "$DATE_STR,\"Hogar - Otro\",200,Gasto" >> "$FILE"
           echo "$DATE_STR,\"Deporte - Gym\",15,Gasto" >> "$FILE"
-          echo "$DATE_STR,\"Deporte - Fisioterapeuta\",45,Gasto" >> "$FILE"
-          echo "$DATE_STR,\"Plataformas\",20,Gasto" >> "$FILE"
+          echo "$DATE_STR,\"Deporte - Fisioterapeuta\",55,Gasto" >> "$FILE"
+          echo "$DATE_STR,\"Plataformas\",6,Gasto" >> "$FILE"
+          echo "$DATE_STR,\"Transporte - Otro\",30,Gasto" >> "$FILE"
 
       - name: Hacer Commit y Subir
         run: |
